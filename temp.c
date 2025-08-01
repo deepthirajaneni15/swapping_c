@@ -13,3 +13,7 @@ temp=a;
 a=b;
 b=temp;
 
+printf("after swapping:\n");
+printf("a=%d\n",a);
+printf("b=%d\n",b);
+
