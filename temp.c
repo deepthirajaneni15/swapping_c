@@ -9,4 +9,7 @@ scanf("%d",&a);
 printf("b=");
 scanf("%d",&b);
 
+temp=a;
+a=b;
+b=temp;
 
